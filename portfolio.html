@@ -1,0 +1,120 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Jameel Ahmed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section
+     q1 href kya kaam karta he
+     a1 hyper refrence link to add link and go where url address set
+     q2 # tag q lagaya 
+     a2 # just symbol it means refrence link will be add later -->
+    <header>
+        <nav>
+            <h1>Jameel Ahmed</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#project">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Hero Section -->
+     <!-- section website k alag part ko define karta he (yaha hero section)
+     id="hero" (isse hum bad me css me style de sakte he)
+     h2 (choti heading "Hi I'm")
+     h1 (bari heading "Jameel ahmed")
+     p (short description)
+     button (ek clickable button "view my work") -->
+     <section id="hero">
+        <div class="hero-content">
+            <h2>Hi, I'm</h2>
+            <h1>Jameel Ahmed</h1>
+            <p>Learning web development and building real projects.</p>
+            <button>View My Work</button>
+        </div>
+        <div class="hero-image">
+            <img src="images/profile.jpg.jpeg" alt="Jameel Ahmed">
+        </div>
+     </section>
+     <!-- About Section -->
+      <!-- section id="about"(ye about section define karta he)
+      div(ek box jiss me content hota he)
+      h2 ( section heading about/skills)
+      p (description text)
+      ul li (skills ki list banata he) -->
+      <section id="about">
+        <div>
+            <h2>About</h2>
+            <p>
+                i am an aspiring web developer with a passion for creating interactive and user-friendly websites. I am currently focusing on expending my skills in HTML, CSS, and Java Script.
+            </p>
+        </div>
+        <div>
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Java Script</li>
+                <li>Python</li>
+                <li>SQL</li>
+            </ul>
+        </div>
+      </section>
+      <!-- project section -->
+       <!-- section id="project"(pura project part define karta he)
+       h2 (heading title my project)
+       div(har ek project k lye ek box banata he)
+       h3 (heading title project)
+       p (chota sa description)
+       button ( button banata he future me ap link laga sakte ho) -->
+       <section id="projects">
+        <h2>My Projects</h2>
+        <div>
+            <h3>Todo App</h3>
+            <p>A simple to-do list app to manage daily tasks efficiently.</p>
+            <button>View Project</button>
+        </div>
+        <div>
+            <h3>Quiz App</h3>
+            <p>A fun quiz application build with HTML, CSS, and Java Script.</p>
+            <button>View Project</button>
+        </div>
+        <div>
+            <h3>Blog Site</h3>
+            <p>A clean and responsive blog website for sharing articles.</p>
+            <button>View Project</button>
+        </div>
+       </section>
+       <!-- contact section
+       section id="contact"(contact section define karta he)
+       ul (contact list info email/phone/etc)
+       form (user k massage bhejne ka box)
+       input(naam or email likhne k lye field)
+       textarea(massage likhne k lye area)
+       button(send massage ka button) -->
+       <section
+        id="contact">
+        <h2>Contact Me</h2>
+        <p>If you have to like to get in touch, feel free to reach out through any of the platforms below</p>
+        <ul>
+            <li>Email: <a href="jbjameelahmed9@gmail.com">jbjameelahmed9</a></li>
+            <li>Phone: <a href="+923158570892">+923158570892</a></li>
+            <li>Linkedin: <a href="https://www.linkedin.com/in/jameel-ahmed-b756b5b8/">https://www.linkedin.com/in/jameel-ahmed-b756b5b8/</a></li>
+            <li>GitHub: <a href="https://github.com/jbjameelahmed9-dotcom">https://github.com/jbjameelahmed9-dotcom</a></li>
+        </ul>
+        <form>
+            <label>Your Name</label><br>
+            <input type="text" name="name" placeholder="Your Name"><br><br>
+            <label>Massage</label><br>
+            <textarea name="massage" rows="4"placeholder="Massage
+            
+            "></textarea> <br><br>
+            <button type="submit">Send Massage</button>
+        </form>
+       </section>
+</body>
+</html>
